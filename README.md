@@ -1,28 +1,31 @@
-# Cybersecurity Engineer Lab — Secure Network Build & Hardening
+# Cybersecurity Engineer Lab
 
-Simulated security-engineering practice across six labs, set in a fictional
-company ("Northgate Labs"): home-lab architecture, vulnerability
+Six simulated security engineering labs set in a fictional company called
+Northgate Labs. The topics are home-lab architecture, vulnerability
 management, firewall rules, cloud misconfigurations, Python log parsing,
-and web-app security.
+and web app security.
 
-> **Lab work, simulated data.** Every host, finding, and network here is
-> fictional. This is practice for junior security analyst / engineer roles,
-> not production engineering experience.
+Everything here is simulated. The hosts, findings, and network are made up,
+and this is practice for junior security roles, not production experience.
+I built it with AI help: I designed the labs, directed the build, and
+tested every exercise myself.
 
-> Built with AI assistance — I designed the labs, directed the build, and tested every exercise myself.
+## The six labs
 
-## What I practised — lab by lab
+1. Home-lab architecture. Designed an isolated virtual lab with snapshots
+   and known-good baselines so testing never touches production.
+2. Vulnerability management. Assessed five findings, prioritized them by
+   severity and exploitability, remediated them, and verified the fixes
+   with follow-up scans.
+3. Network security. Wrote a default-deny firewall ruleset that blocks
+   port scanning while still allowing legitimate SSH.
+4. Cloud security. Found and fixed four misconfigurations: public storage
+   exposure, open SSH, wildcard IAM permissions, and logging gaps.
+5. Python automation. Wrote a log parser script to pull out and summarize
+   security events.
+6. Web app security. Found a Cross-Site Scripting (XSS) vulnerability,
+   fixed it, and retested to verify the fix worked.
 
-| Lab | Focus |
-| --- | --- |
-| 1 — Home-lab architecture | Isolated virtual lab design with snapshots and known-good baselines, so testing never touches production |
-| 2 — Vulnerability management | Assessed and prioritized five findings by severity and exploitability, remediated, and verified fixes with follow-up scans |
-| 3 — Network security | Default-deny firewall ruleset that blocks port-scanning while preserving legitimate SSH |
-| 4 — Cloud security | Found and fixed four misconfigurations: public storage exposure, open SSH, wildcard IAM permissions, logging gaps |
-| 5 — Python automation | Log-parser script to extract and summarize security events |
-| 6 — Web-app security | Identified and remediated a Cross-Site Scripting (XSS) vulnerability, then retested to verify the fix |
-
-## Principles throughout
-
-Least-privilege access, network isolation, verify-after-fix, and documenting
-findings so another engineer can act on them.
+The same ideas come up in every lab: least privilege, network isolation,
+verify after you fix, and write findings down clearly enough that another
+engineer can act on them.
